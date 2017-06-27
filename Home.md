@@ -12,9 +12,9 @@ Welcome to the test wiki!
 #문서링크
 [test1] (https://github.com/wizplan/git_test/wiki/Test1)
 [테스크링크](https://github.com/wizplan/git_test)
-[미생성된 문서](https://github.com/wizplan/git_test/wiki/미생성된 문서)
+[미생성된 문서](https://github.com/wizplan/git_test/wiki/doc미생성된 문서)
 
-
+위키는 자료사전 처럼 쓸수 있는거 
 ---가 hr같은 수평선
 #:h1, ##:h2,###:h3로보면되고
 *쓰고하는게 ul , li로 보면되는듯
