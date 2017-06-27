@@ -13,3 +13,9 @@ Welcome to the test wiki!
 [test1] (https://github.com/wizplan/git_test/wiki/Test1)
 [테스크링크](https://github.com/wizplan/git_test)
 [미생성된 문서](https://github.com/wizplan/git_test/wiki/미생성된 문서)
+
+
+---가 hr같은 수평선
+#:h1, ##:h2,###:h3로보면되고
+*쓰고하는게 ul , li로 보면되는듯
+[링크누를거](해당링크에실질주소)
